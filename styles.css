@@ -1,0 +1,57 @@
+/* Fondo general de la página */
+body {
+    background-color: #F8F9FA; /* Blanco suave */
+    font-family: 'Arial', sans-serif;
+}
+
+/* Estilo de la barra de navegación */
+.navbar {
+    background-color: #E3F2FD; /* Azul claro */
+}
+
+/* Estilo del título de la navbar */
+.navbar-brand {
+    color: #003087 !important; /* Azul oscuro */
+    font-weight: bold;
+}
+
+/* Estilo de los enlaces de la navbar */
+.nav-link {
+    color: #343A40 !important; /* Gris oscuro */
+}
+
+.nav-link:hover {
+    color: #28A745 !important; /* Verde vibrante al pasar el mouse */
+}
+
+/* Estilo de los encabezados de secciones */
+h2 {
+    color: #003087; /* Azul oscuro */
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+/* Estilo de los elementos de la lista de cursos */
+.list-group-item {
+    background-color: #FFFFFF; /* Fondo blanco */
+    border: 1px solid #E3F2FD; /* Borde azul claro */
+    margin-bottom: 0.5rem;
+    transition: transform 0.2s;
+}
+
+.list-group-item:hover {
+    transform: scale(1.02); /* Efecto de zoom al pasar el mouse */
+}
+
+/* Estilo de los enlaces dentro de la lista */
+.list-group-item a {
+    color: #28A745; /* Verde vibrante */
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.list-group-item a:hover {
+    color: #38C172; /* Verde más claro al pasar el mouse */
+}
+
+/* Estilo del
